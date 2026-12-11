@@ -1,7 +1,7 @@
 # Multi-stage build für Baikal
 FROM alpine AS builder
 
-ENV VERSION 0.13.0
+ENV VERSION 0.13.1
 
 ADD https://github.com/sabre-io/Baikal/releases/download/$VERSION/baikal-$VERSION.zip .
 RUN apk add unzip && unzip -q baikal-$VERSION.zip
